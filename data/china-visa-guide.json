@@ -1,0 +1,43 @@
+{
+  "last_updated": "2026-12",
+  "disclaimer": "Visa policies change frequently. Always check with the Chinese Embassy/Consulate or official sources before travel.",
+  "visa_free_countries_30_days": [
+    "Singapore",
+    "Malaysia",
+    "Thailand",
+    "Fiji",
+    "Maldives",
+    "Brunei",
+    "United Arab Emirates",
+    "Qatar",
+    "Armenia",
+    "Kazakhstan",
+    "Belarus",
+    "Georgia",
+    "Albania",
+    "Serbia",
+    "Bosnia and Herzegovina",
+    "San Marino",
+    "Mauritius",
+    "Seychelles",
+    "Bahamas",
+    "Barbados",
+    "Grenada",
+    "Ecuador",
+    "Tonga",
+    "Suriname",
+    "Dominica",
+    "Antigua and Barbuda"
+  ],
+  "transit_24h_free": "Citizens of most countries can transit visa-free for up to 24 hours when staying in the same city and holding an onward ticket",
+  "transit_240h": "240-hour visa-free transit policy available in major cities including Beijing, Shanghai, Guangzhou, Shenzhen, Chengdu, Xi'an for citizens of 54 countries",
+  "visa_types": {
+    "L_visa": "Tourist visa, typically valid 30-90 days",
+    "M_visa": "Business visa",
+    "X_visa": "Student visa",
+    "Z_visa": "Work visa",
+    "Q_visa": "Family visit visa"
+  },
+  "invitation_letter": "An official invitation letter (TE) is required for some visa applications and can speed up the process",
+  "processing_time": "Typically 4-7 working days; express service available in some cities"
+}

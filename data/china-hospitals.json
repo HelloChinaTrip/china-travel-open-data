@@ -1,0 +1,823 @@
+[
+  {
+    "hospital": "Guanganmen Hospital, China Academy of Chinese Medical Sciences",
+    "city": "Beijing",
+    "description": "National TCM Cancer Center, prominent TCM features in Endocrinology, Cardiology, Proctology, etc.",
+    "specialties": [
+      "TCM Oncology",
+      "Endocrinology",
+      "Proctology"
+    ],
+    "url": "https://hellochinatrip.com/med/appointment?city=Beijing&hospital=Guanganmen%20Hospital%2C%20China%20Academy%20of%20Chinese%20Medical%20Sciences"
+  },
+  {
+    "hospital": "Fuwei Hospital, CAMS & PUMC",
+    "city": "Beijing",
+    "description": "National Center for Cardiovascular Diseases, world-leading capability in cardiovascular medicine and surgery.",
+    "specialties": [
+      "Cardiovascular Medicine",
+      "Cardiovascular Surgery"
+    ],
+    "url": "https://hellochinatrip.com/med/appointment?city=Beijing&hospital=Fuwei%20Hospital%2C%20CAMS%20%26%20PUMC"
+  },
+  {
+    "hospital": "Beijing Hospital of Traditional Chinese Medicine",
+    "city": "Beijing",
+    "description": "National Clinical Research Base for TCM, obvious advantages in TCM Dermatology, Acupuncture, Oncology, etc.",
+    "specialties": [
+      "TCM Dermatology",
+      "Acupuncture",
+      "TCM Oncology"
+    ],
+    "url": "https://hellochinatrip.com/med/appointment?city=Beijing&hospital=Beijing%20Hospital%20of%20Traditional%20Chinese%20Medicine"
+  },
+  {
+    "hospital": "Dongzhimen Hospital, Beijing University of Chinese Medicine",
+    "city": "Beijing",
+    "description": "National Clinical Research Base for TCM, leading in TCM Encephalopathy, Nephrology, Endocrinology, etc.",
+    "specialties": [
+      "TCM Encephalopathy",
+      "Nephrology",
+      "Endocrinology"
+    ],
+    "url": "https://hellochinatrip.com/med/appointment?city=Beijing&hospital=Dongzhimen%20Hospital%2C%20Beijing%20University%20of%20Chinese%20Medicine"
+  },
+  {
+    "hospital": "Peking Union Medical College Hospital (East Campus)",
+    "city": "Beijing",
+    "description": "Top comprehensive strength in China, center for diagnosis and treatment of difficult and critical diseases, with balanced and excellent departments.",
+    "specialties": [
+      "Comprehensive",
+      "Difficult & Critical Diseases"
+    ],
+    "url": "https://hellochinatrip.com/med/appointment?city=Beijing&hospital=Peking%20Union%20Medical%20College%20Hospital%20(East%20Campus)"
+  },
+  {
+    "hospital": "Peking Union Medical College Hospital (West Campus)",
+    "city": "Beijing",
+    "description": "Important campus of PUMCH, featured with Obstetrics and Gynecology, Endocrinology, Plastic Surgery, etc.",
+    "specialties": [
+      "Obstetrics & Gynecology",
+      "Endocrinology",
+      "Plastic Surgery"
+    ],
+    "url": "https://hellochinatrip.com/med/appointment?city=Beijing&hospital=Peking%20Union%20Medical%20College%20Hospital%20(West%20Campus)"
+  },
+  {
+    "hospital": "Peking University People's Hospital",
+    "city": "Beijing",
+    "description": "Strong comprehensive strength, advantageous in Hematology, Bone & Joint Diseases, and Liver Diseases.",
+    "specialties": [
+      "Hematology",
+      "Bone & Joint Diseases",
+      "Liver Diseases"
+    ],
+    "url": "https://hellochinatrip.com/med/appointment?city=Beijing&hospital=Peking%20University%20People's%20Hospital"
+  },
+  {
+    "hospital": "Peking University School of Stomatology",
+    "city": "Beijing",
+    "description": "Ranked No. 1 in Stomatology in China, top-tier clinical, teaching, and research levels.",
+    "specialties": [
+      "Stomatology",
+      "Oral Surgery"
+    ],
+    "url": "https://hellochinatrip.com/med/appointment?city=Beijing&hospital=Peking%20University%20School%20of%20Stomatology"
+  },
+  {
+    "hospital": "Peking University First Hospital",
+    "city": "Beijing",
+    "description": "Strong comprehensive strength, top-tier Urology, Nephrology, Pediatrics, and Dermatology in China.",
+    "specialties": [
+      "Urology",
+      "Nephrology",
+      "Pediatrics",
+      "+1 more"
+    ],
+    "url": "https://hellochinatrip.com/med/appointment?city=Beijing&hospital=Peking%20University%20First%20Hospital"
+  },
+  {
+    "hospital": "Peking University Third Hospital",
+    "city": "Beijing",
+    "description": "Leading in Sports Medicine, Reproductive Medicine, Orthopedics, Ophthalmology, Gastroenterology, etc.",
+    "specialties": [
+      "Sports Medicine",
+      "Reproductive Medicine",
+      "Orthopedics"
+    ],
+    "url": "https://hellochinatrip.com/med/appointment?city=Beijing&hospital=Peking%20University%20Third%20Hospital"
+  },
+  {
+    "hospital": "Beijing Jishuitan Hospital",
+    "city": "Beijing",
+    "description": "Top-tier Orthopedics, Burn Surgery, and Hand Surgery in China.",
+    "specialties": [
+      "Orthopedics",
+      "Burn Surgery",
+      "Hand Surgery"
+    ],
+    "url": "https://hellochinatrip.com/med/appointment?city=Beijing&hospital=Beijing%20Jishuitan%20Hospital"
+  },
+  {
+    "hospital": "Xuanwu Hospital, CMU",
+    "city": "Beijing",
+    "description": "Featured with Neuroscience and Geriatrics, leading in Neurology and Functional Neurosurgery.",
+    "specialties": [
+      "Neuroscience",
+      "Geriatrics",
+      "Neurology"
+    ],
+    "url": "https://hellochinatrip.com/med/appointment?city=Beijing&hospital=Xuanwu%20Hospital%2C%20CMU"
+  },
+  {
+    "hospital": "Beijing Children's Hospital, CMU",
+    "city": "Beijing",
+    "description": "National Center for Children's Health, complete pediatric sub-specialties with leading diagnostic and treatment levels.",
+    "specialties": [
+      "Pediatrics"
+    ],
+    "url": "https://hellochinatrip.com/med/appointment?city=Beijing&hospital=Beijing%20Children's%20Hospital%2C%20CMU"
+  },
+  {
+    "hospital": "Beijing Friendship Hospital, CMU",
+    "city": "Beijing",
+    "description": "Strong comprehensive strength, featured with Gastroenterology, Liver Disease Center, Urology, and Kidney Transplantation.",
+    "specialties": [
+      "Gastroenterology",
+      "Urology",
+      "Kidney Transplantation"
+    ],
+    "url": "https://hellochinatrip.com/med/appointment?city=Beijing&hospital=Beijing%20Friendship%20Hospital%2C%20CMU"
+  },
+  {
+    "hospital": "Beijing Tongren Hospital, CMU",
+    "city": "Beijing",
+    "description": "Top-tier Ophthalmology and Otorhinolaryngology Head and Neck Surgery in China, also featured with Cardiovascular Center.",
+    "specialties": [
+      "Ophthalmology",
+      "Otorhinolaryngology",
+      "Cardiovascular"
+    ],
+    "url": "https://hellochinatrip.com/med/appointment?city=Beijing&hospital=Beijing%20Tongren%20Hospital%2C%20CMU"
+  },
+  {
+    "hospital": "Beijing Tiantan Hospital, CMU",
+    "city": "Beijing",
+    "description": "Leading in Neurosurgery and Neurology in China, National Clinical Research Center for Neurological Diseases.",
+    "specialties": [
+      "Neurosurgery",
+      "Neurology"
+    ],
+    "url": "https://hellochinatrip.com/med/appointment?city=Beijing&hospital=Beijing%20Tiantan%20Hospital%2C%20CMU"
+  },
+  {
+    "hospital": "Beijing Anzhen Hospital, CMU",
+    "city": "Beijing",
+    "description": "Featured with cardiopulmonary vascular diseases, strong in Cardiology and Cardiac Surgery.",
+    "specialties": [
+      "Cardiology",
+      "Cardiac Surgery",
+      "Cardiopulmonary"
+    ],
+    "url": "https://hellochinatrip.com/med/appointment?city=Beijing&hospital=Beijing%20Anzhen%20Hospital%2C%20CMU"
+  },
+  {
+    "hospital": "Beijing Chaoyang Hospital, CMU",
+    "city": "Beijing",
+    "description": "Featured with Respirology, Emergency Medicine, and Organ Transplantation (especially Lung Transplantation).",
+    "specialties": [
+      "Respirology",
+      "Emergency Medicine",
+      "Organ Transplantation"
+    ],
+    "url": "https://hellochinatrip.com/med/appointment?city=Beijing&hospital=Beijing%20Chaoyang%20Hospital%2C%20CMU"
+  },
+  {
+    "hospital": "Longhua Hospital, Shanghai University of TCM",
+    "city": "Shanghai",
+    "description": "National Clinical Research Base for TCM, prominent in TCM Oncology, Orthopedics, Gastroenterology, etc.",
+    "specialties": [
+      "TCM Oncology",
+      "TCM Orthopedics",
+      "TCM Gastroenterology"
+    ],
+    "url": "https://hellochinatrip.com/med/appointment?city=Shanghai&hospital=Longhua%20Hospital%2C%20Shanghai%20University%20of%20TCM"
+  },
+  {
+    "hospital": "Renji Hospital, Shanghai Jiao Tong University School of Medicine",
+    "city": "Shanghai",
+    "description": "Significant advantages in Gastroenterology, Rheumatology, Liver Surgery, Urology, and Reproductive Medicine.",
+    "specialties": [
+      "Gastroenterology",
+      "Rheumatology",
+      "Liver Surgery"
+    ],
+    "url": "https://hellochinatrip.com/med/appointment?city=Shanghai&hospital=Renji%20Hospital%2C%20Shanghai%20Jiao%20Tong%20University%20School%20of%20Medicine"
+  },
+  {
+    "hospital": "Ruijin Hospital, Shanghai Jiao Tong University School of Medicine",
+    "city": "Shanghai",
+    "description": "Top comprehensive strength, leading in Endocrinology & Metabolism, Hematology, and Burn Surgery.",
+    "specialties": [
+      "Endocrinology",
+      "Hematology",
+      "Burn Surgery"
+    ],
+    "url": "https://hellochinatrip.com/med/appointment?city=Shanghai&hospital=Ruijin%20Hospital%2C%20Shanghai%20Jiao%20Tong%20University%20School%20of%20Medicine"
+  },
+  {
+    "hospital": "Shanghai Ninth People's Hospital",
+    "city": "Shanghai",
+    "description": "Leading in Plastic Surgery, Oral & Maxillofacial Surgery, and Orthopedics (Joints) nationwide.",
+    "specialties": [
+      "Plastic Surgery",
+      "Oral & Maxillofacial",
+      "Orthopedics"
+    ],
+    "url": "https://hellochinatrip.com/med/appointment?city=Shanghai&hospital=Shanghai%20Ninth%20People's%20Hospital"
+  },
+  {
+    "hospital": "Shanghai Children's Medical Center",
+    "city": "Shanghai",
+    "description": "National Children's Medical Center, world-renowned Pediatric Heart Center and Hematology-Oncology Center.",
+    "specialties": [
+      "Pediatric Cardiology",
+      "Pediatric Oncology"
+    ],
+    "url": "https://hellochinatrip.com/med/appointment?city=Shanghai&hospital=Shanghai%20Children's%20Medical%20Center"
+  },
+  {
+    "hospital": "Shanghai General Hospital",
+    "city": "Shanghai",
+    "description": "Strong comprehensive strength, focusing on Ophthalmology, Urology, Gastroenterology, and Cardiovascular Dept.",
+    "specialties": [
+      "Ophthalmology",
+      "Urology",
+      "Gastroenterology"
+    ],
+    "url": "https://hellochinatrip.com/med/appointment?city=Shanghai&hospital=Shanghai%20General%20Hospital"
+  },
+  {
+    "hospital": "Shanghai Sixth People's Hospital",
+    "city": "Shanghai",
+    "description": "Renowned nationwide for Orthopedics (especially Traumatic Orthopedics), strong in Endocrinology & Metabolism and ENT.",
+    "specialties": [
+      "Orthopedics",
+      "Endocrinology",
+      "ENT"
+    ],
+    "url": "https://hellochinatrip.com/med/appointment?city=Shanghai&hospital=Shanghai%20Sixth%20People's%20Hospital"
+  },
+  {
+    "hospital": "Shanghai Mental Health Center",
+    "city": "Shanghai",
+    "description": "National Center for Mental Disorders, leading in Psychiatry and Psychology clinical practice and research.",
+    "specialties": [
+      "Psychiatry",
+      "Psychology"
+    ],
+    "url": "https://hellochinatrip.com/med/appointment?city=Shanghai&hospital=Shanghai%20Mental%20Health%20Center"
+  },
+  {
+    "hospital": "Shanghai Chest Hospital",
+    "city": "Shanghai",
+    "description": "Specialist hospital featured with Cardiothoracic diseases, top-tier Cardiology and Thoracic Surgery.",
+    "specialties": [
+      "Cardiology",
+      "Thoracic Surgery"
+    ],
+    "url": "https://hellochinatrip.com/med/appointment?city=Shanghai&hospital=Shanghai%20Chest%20Hospital"
+  },
+  {
+    "hospital": "Zhongshan Hospital, Fudan University",
+    "city": "Shanghai",
+    "description": "Nationally renowned for Cardiovascular Diseases, Liver Cancer Comprehensive Treatment, Respiratory Diseases, etc.",
+    "specialties": [
+      "Cardiovascular",
+      "Liver Cancer",
+      "Respiratory"
+    ],
+    "url": "https://hellochinatrip.com/med/appointment?city=Shanghai&hospital=Zhongshan%20Hospital%2C%20Fudan%20University"
+  },
+  {
+    "hospital": "Children's Hospital of Fudan University",
+    "city": "Shanghai",
+    "description": "National Children's Medical Center, comprehensive leader in Neonatology, Pediatric Surgery, Neurology, etc.",
+    "specialties": [
+      "Neonatology",
+      "Pediatric Surgery",
+      "Pediatric Neurology"
+    ],
+    "url": "https://hellochinatrip.com/med/appointment?city=Shanghai&hospital=Children's%20Hospital%20of%20Fudan%20University"
+  },
+  {
+    "hospital": "Huashan Hospital, Fudan University",
+    "city": "Shanghai",
+    "description": "No. 1 in Dermatology nationwide, superb strength in Neurosurgery, Infectious Diseases, and Hand Surgery.",
+    "specialties": [
+      "Dermatology",
+      "Neurosurgery",
+      "Infectious Diseases"
+    ],
+    "url": "https://hellochinatrip.com/med/appointment?city=Shanghai&hospital=Huashan%20Hospital%2C%20Fudan%20University"
+  },
+  {
+    "hospital": "Eye & ENT Hospital of Fudan University",
+    "city": "Shanghai",
+    "description": "Top specialist hospital for Ophthalmology and ENT in China, with extremely high reputation.",
+    "specialties": [
+      "Ophthalmology",
+      "ENT/Otorhinolaryngology"
+    ],
+    "url": "https://hellochinatrip.com/med/appointment?city=Shanghai&hospital=Eye%20%26%20ENT%20Hospital%20of%20Fudan%20University"
+  },
+  {
+    "hospital": "Fudan University Shanghai Cancer Center",
+    "city": "Shanghai",
+    "description": "Top cancer specialist hospital, leading in Pathology Diagnosis and Multidisciplinary Treatment.",
+    "specialties": [
+      "Oncology",
+      "Pathology"
+    ],
+    "url": "https://hellochinatrip.com/med/appointment?city=Shanghai&hospital=Fudan%20University%20Shanghai%20Cancer%20Center"
+  },
+  {
+    "hospital": "Changhai Hospital (First Affiliated Hospital of NMU)",
+    "city": "Shanghai",
+    "description": "Featured with Burn Surgery, Hepatobiliary Surgery, Cardiothoracic Surgery, and Gastroenterology.",
+    "specialties": [
+      "Burn Surgery",
+      "Hepatobiliary Surgery",
+      "Gastroenterology"
+    ],
+    "url": "https://hellochinatrip.com/med/appointment?city=Shanghai&hospital=Changhai%20Hospital%20(First%20Affiliated%20Hospital%20of%20NMU)"
+  },
+  {
+    "hospital": "Shanghai Changzheng Hospital",
+    "city": "Shanghai",
+    "description": "Traditional advantages in Orthopedics, Nephrology, Neurosurgery, Plastic Surgery, and Emergency Medicine.",
+    "specialties": [
+      "Orthopedics",
+      "Nephrology",
+      "Neurosurgery"
+    ],
+    "url": "https://hellochinatrip.com/med/appointment?city=Shanghai&hospital=Shanghai%20Changzheng%20Hospital"
+  },
+  {
+    "hospital": "Zhongshan Ophthalmic Center, Sun Yat-sen University",
+    "city": "Guangzhou",
+    "description": "Top Ophthalmology specialist hospital in China, internationally renowned clinical service and research.",
+    "specialties": [
+      "Ophthalmology"
+    ],
+    "url": "https://hellochinatrip.com/med/appointment?city=Guangzhou&hospital=Zhongshan%20Ophthalmic%20Center%2C%20Sun%20Yat-sen%20University"
+  },
+  {
+    "hospital": "Sun Yat-sen Memorial Hospital, Sun Yat-sen University",
+    "city": "Guangzhou",
+    "description": "First western medicine hospital in China, strong in Urology, Endocrinology, and General Surgery.",
+    "specialties": [
+      "Urology",
+      "Endocrinology",
+      "General Surgery"
+    ],
+    "url": "https://hellochinatrip.com/med/appointment?city=Guangzhou&hospital=Sun%20Yat-sen%20Memorial%20Hospital%2C%20Sun%20Yat-sen%20University"
+  },
+  {
+    "hospital": "Sun Yat-sen University Cancer Center",
+    "city": "Guangzhou",
+    "description": "Top cancer specialist hospital, especially leading in Nasopharyngeal Carcinoma and Liver Cancer treatment.",
+    "specialties": [
+      "Oncology",
+      "Nasopharyngeal Carcinoma",
+      "Liver Cancer"
+    ],
+    "url": "https://hellochinatrip.com/med/appointment?city=Guangzhou&hospital=Sun%20Yat-sen%20University%20Cancer%20Center"
+  },
+  {
+    "hospital": "The First Affiliated Hospital, Sun Yat-sen University",
+    "city": "Guangzhou",
+    "description": "Medical leader in South China, comprehensive leader in Nephrology, General Surgery, Neurology, Endocrinology, etc.",
+    "specialties": [
+      "Nephrology",
+      "General Surgery",
+      "Neurology"
+    ],
+    "url": "https://hellochinatrip.com/med/appointment?city=Guangzhou&hospital=The%20First%20Affiliated%20Hospital%2C%20Sun%20Yat-sen%20University"
+  },
+  {
+    "hospital": "The Third Affiliated Hospital of Sun Yat-sen University",
+    "city": "Guangzhou",
+    "description": "Leading in Liver Diseases and Mental/Psychological Diseases, strong in Infectious Diseases and Rheumatology.",
+    "specialties": [
+      "Liver Diseases",
+      "Psychiatry",
+      "Infectious Diseases"
+    ],
+    "url": "https://hellochinatrip.com/med/appointment?city=Guangzhou&hospital=The%20Third%20Affiliated%20Hospital%20of%20Sun%20Yat-sen%20University"
+  },
+  {
+    "hospital": "Nanfang Hospital, Southern Medical University",
+    "city": "Guangzhou",
+    "description": "Strong comprehensive strength, with key national disciplines in Infectious Diseases, Nephrology, Orthopedics, Hematology.",
+    "specialties": [
+      "Infectious Diseases",
+      "Nephrology",
+      "Orthopedics"
+    ],
+    "url": "https://hellochinatrip.com/med/appointment?city=Guangzhou&hospital=Nanfang%20Hospital%2C%20Southern%20Medical%20University"
+  },
+  {
+    "hospital": "Zhujiang Hospital, Southern Medical University",
+    "city": "Guangzhou",
+    "description": "Comprehensive hospital, focused on Neurosurgery, Orthopedics, Pediatrics, ENT, and Oncology.",
+    "specialties": [
+      "Neurosurgery",
+      "Orthopedics",
+      "Pediatrics"
+    ],
+    "url": "https://hellochinatrip.com/med/appointment?city=Guangzhou&hospital=Zhujiang%20Hospital%2C%20Southern%20Medical%20University"
+  },
+  {
+    "hospital": "Guangdong Provincial Hospital of Chinese Medicine",
+    "city": "Guangzhou",
+    "description": "Largest and strongest TCM hospital in China, emphasizing both TCM features and emergency/critical care.",
+    "specialties": [
+      "TCM",
+      "Emergency Medicine"
+    ],
+    "url": "https://hellochinatrip.com/med/appointment?city=Guangzhou&hospital=Guangdong%20Provincial%20Hospital%20of%20Chinese%20Medicine"
+  },
+  {
+    "hospital": "Guangdong Provincial People's Hospital",
+    "city": "Guangzhou",
+    "description": "Top-tier Cardiovascular specialty, prominent in Geriatrics, Lung Cancer, Cardiac Surgery, and Cardiology.",
+    "specialties": [
+      "Cardiovascular",
+      "Geriatrics",
+      "Oncology"
+    ],
+    "url": "https://hellochinatrip.com/med/appointment?city=Guangzhou&hospital=Guangdong%20Provincial%20People's%20Hospital"
+  },
+  {
+    "hospital": "Guangdong Provincial Stomatological Hospital",
+    "city": "Guangzhou",
+    "description": "Leading Stomatological specialist hospital in South China with comprehensive clinical techniques.",
+    "specialties": [
+      "Stomatology"
+    ],
+    "url": "https://hellochinatrip.com/med/appointment?city=Guangzhou&hospital=Guangdong%20Provincial%20Stomatological%20Hospital"
+  },
+  {
+    "hospital": "The First Affiliated Hospital of Guangzhou University of Chinese Medicine",
+    "city": "Guangzhou",
+    "description": "National TCM Emergency and Rheumatology Center, prominent in TCM Orthopedics, Endocrinology, etc.",
+    "specialties": [
+      "TCM Emergency",
+      "Rheumatology",
+      "TCM Orthopedics"
+    ],
+    "url": "https://hellochinatrip.com/med/appointment?city=Guangzhou&hospital=The%20First%20Affiliated%20Hospital%20of%20Guangzhou%20University%20of%20Chinese%20Medicine"
+  },
+  {
+    "hospital": "The First Affiliated Hospital of Guangzhou Medical University",
+    "city": "Guangzhou",
+    "description": "National Center for Respiratory Medicine, world-leading Respiratory Medicine (Dr. Zhong Nanshan's team).",
+    "specialties": [
+      "Respiratory Medicine"
+    ],
+    "url": "https://hellochinatrip.com/med/appointment?city=Guangzhou&hospital=The%20First%20Affiliated%20Hospital%20of%20Guangzhou%20Medical%20University"
+  },
+  {
+    "hospital": "The Second Affiliated Hospital of Guangzhou Medical University",
+    "city": "Guangzhou",
+    "description": "Advantageous in Neurology, Pain Medicine, Allergy, and Cardiovascular Medicine.",
+    "specialties": [
+      "Neurology",
+      "Pain Medicine",
+      "Allergy"
+    ],
+    "url": "https://hellochinatrip.com/med/appointment?city=Guangzhou&hospital=The%20Second%20Affiliated%20Hospital%20of%20Guangzhou%20Medical%20University"
+  },
+  {
+    "hospital": "Guangzhou Women and Children's Medical Center",
+    "city": "Guangzhou",
+    "description": "National Children's Regional Medical Center, leading in scale and level of Pediatrics and Obstetrics & Gynecology.",
+    "specialties": [
+      "Pediatrics",
+      "Obstetrics & Gynecology"
+    ],
+    "url": "https://hellochinatrip.com/med/appointment?city=Guangzhou&hospital=Guangzhou%20Women%20and%20Children's%20Medical%20Center"
+  },
+  {
+    "hospital": "Guangzhou First People's Hospital",
+    "city": "Guangzhou",
+    "description": "Leading municipal hospital, featured with Geriatrics, Gastroenterology, Hematology, and Orthopedics.",
+    "specialties": [
+      "Geriatrics",
+      "Gastroenterology",
+      "Hematology"
+    ],
+    "url": "https://hellochinatrip.com/med/appointment?city=Guangzhou&hospital=Guangzhou%20First%20People's%20Hospital"
+  },
+  {
+    "hospital": "Cancer Hospital Chinese Academy of Medical Sciences, Shenzhen Center",
+    "city": "Shenzhen",
+    "description": "Southern Branch of National Cancer Center, oncology diagnosis and treatment level benchmarking Beijing.",
+    "specialties": [
+      "Oncology"
+    ],
+    "url": "https://hellochinatrip.com/med/appointment?city=Shenzhen&hospital=Cancer%20Hospital%20Chinese%20Academy%20of%20Medical%20Sciences%2C%20Shenzhen%20Center"
+  },
+  {
+    "hospital": "The Seventh Affiliated Hospital, Sun Yat-sen University",
+    "city": "Shenzhen",
+    "description": "Directly affiliated hospital of SYSU in Shenzhen, featured with Digestive Disease Center.",
+    "specialties": [
+      "Gastroenterology"
+    ],
+    "url": "https://hellochinatrip.com/med/appointment?city=Shenzhen&hospital=The%20Seventh%20Affiliated%20Hospital%2C%20Sun%20Yat-sen%20University"
+  },
+  {
+    "hospital": "Peking University Shenzhen Hospital",
+    "city": "Shenzhen",
+    "description": "High-level municipal hospital, featured with OB/GYN & Reproductive Medicine, Plastic Surgery, Orthopedics, Oncology.",
+    "specialties": [
+      "Reproductive Medicine",
+      "Plastic Surgery",
+      "Orthopedics"
+    ],
+    "url": "https://hellochinatrip.com/med/appointment?city=Shenzhen&hospital=Peking%20University%20Shenzhen%20Hospital"
+  },
+  {
+    "hospital": "Huazhong University of Science and Technology Union Shenzhen Hospital",
+    "city": "Shenzhen",
+    "description": "Regional medical center, focused on Infectious Diseases, Orthopedics, Cardiology, and Neurosurgery.",
+    "specialties": [
+      "Infectious Diseases",
+      "Orthopedics",
+      "Cardiology"
+    ],
+    "url": "https://hellochinatrip.com/med/appointment?city=Shenzhen&hospital=Huazhong%20University%20of%20Science%20and%20Technology%20Union%20Shenzhen%20Hospital"
+  },
+  {
+    "hospital": "Shenzhen Hospital of Southern Medical University",
+    "city": "Shenzhen",
+    "description": "Rapid development in Gastroenterology, Neurosurgery, Plastic Surgery, and Obstetrics.",
+    "specialties": [
+      "Gastroenterology",
+      "Neurosurgery",
+      "Plastic Surgery"
+    ],
+    "url": "https://hellochinatrip.com/med/appointment?city=Shenzhen&hospital=Shenzhen%20Hospital%20of%20Southern%20Medical%20University"
+  },
+  {
+    "hospital": "Shenzhen Traditional Chinese Medicine Hospital",
+    "city": "Shenzhen",
+    "description": "National Clinical Research Base for TCM, leading in Liver Diseases, Nephrology, Acupuncture, and Spleen & Stomach.",
+    "specialties": [
+      "TCM",
+      "Liver Diseases",
+      "Acupuncture"
+    ],
+    "url": "https://hellochinatrip.com/med/appointment?city=Shenzhen&hospital=Shenzhen%20Traditional%20Chinese%20Medicine%20Hospital"
+  },
+  {
+    "hospital": "Shenzhen People's Hospital",
+    "city": "Shenzhen",
+    "description": "First Grade 3 Class A hospital in Shenzhen, leading comprehensive strength, focused on Respirology, ID, and Nephrology.",
+    "specialties": [
+      "Respirology",
+      "Infectious Diseases",
+      "Nephrology"
+    ],
+    "url": "https://hellochinatrip.com/med/appointment?city=Shenzhen&hospital=Shenzhen%20People's%20Hospital"
+  },
+  {
+    "hospital": "Shenzhen Children's Hospital",
+    "city": "Shenzhen",
+    "description": "Large children's specialist hospital in South China, strong in Pediatric Surgery, Critical Care, and Hematology-Oncology.",
+    "specialties": [
+      "Pediatric Surgery",
+      "Pediatric Oncology"
+    ],
+    "url": "https://hellochinatrip.com/med/appointment?city=Shenzhen&hospital=Shenzhen%20Children's%20Hospital"
+  },
+  {
+    "hospital": "Shenzhen Maternity & Child Healthcare Hospital",
+    "city": "Shenzhen",
+    "description": "Leading Maternal and Child health specialist, strong in Obstetrics, Neonatology, and Reproductive Health.",
+    "specialties": [
+      "Obstetrics",
+      "Neonatology",
+      "Reproductive Health"
+    ],
+    "url": "https://hellochinatrip.com/med/appointment?city=Shenzhen&hospital=Shenzhen%20Maternity%20%26%20Child%20Healthcare%20Hospital"
+  },
+  {
+    "hospital": "Shenzhen Kangning Hospital",
+    "city": "Shenzhen",
+    "description": "National Clinical Research Center for Mental Diseases, leading in Psychiatry and Psychology.",
+    "specialties": [
+      "Psychiatry",
+      "Psychology"
+    ],
+    "url": "https://hellochinatrip.com/med/appointment?city=Shenzhen&hospital=Shenzhen%20Kangning%20Hospital"
+  },
+  {
+    "hospital": "Shenzhen Third People's Hospital",
+    "city": "Shenzhen",
+    "description": "National Center for Infectious Diseases, leading in treatment of Liver Diseases, AIDS, and Emerging Infectious Diseases.",
+    "specialties": [
+      "Infectious Diseases",
+      "Liver Diseases"
+    ],
+    "url": "https://hellochinatrip.com/med/appointment?city=Shenzhen&hospital=Shenzhen%20Third%20People's%20Hospital"
+  },
+  {
+    "hospital": "Shenzhen Second People's Hospital",
+    "city": "Shenzhen",
+    "description": "Provincial key disciplines in Orthopedics (Spine), Neurosurgery, Burn Surgery, and ENT.",
+    "specialties": [
+      "Orthopedics",
+      "Neurosurgery",
+      "Burn Surgery"
+    ],
+    "url": "https://hellochinatrip.com/med/appointment?city=Shenzhen&hospital=Shenzhen%20Second%20People's%20Hospital"
+  },
+  {
+    "hospital": "Shenzhen Eye Hospital",
+    "city": "Shenzhen",
+    "description": "Municipal eye specialist hospital, advantageous in Fundus Diseases, Cataracts, and Optometry.",
+    "specialties": [
+      "Ophthalmology"
+    ],
+    "url": "https://hellochinatrip.com/med/appointment?city=Shenzhen&hospital=Shenzhen%20Eye%20Hospital"
+  },
+  {
+    "hospital": "The University of Hong Kong-Shenzhen Hospital",
+    "city": "Shenzhen",
+    "description": "HK-Shenzhen cooperation, international management, prominent in General Practice, Organ Transplant, Pediatrics, Oncology.",
+    "specialties": [
+      "General Practice",
+      "Organ Transplant",
+      "Oncology"
+    ],
+    "url": "https://hellochinatrip.com/med/appointment?city=Shenzhen&hospital=The%20University%20of%20Hong%20Kong-Shenzhen%20Hospital"
+  },
+  {
+    "hospital": "West China Hospital, Sichuan University",
+    "city": "Chengdu",
+    "description": "Medical center of West China, top comprehensive strength, almost all specialties ranked in top 10 nationwide.",
+    "specialties": [
+      "Comprehensive",
+      "Rare Diseases"
+    ],
+    "url": "https://hellochinatrip.com/med/appointment?city=Chengdu&hospital=West%20China%20Hospital%2C%20Sichuan%20University"
+  },
+  {
+    "hospital": "West China School of Stomatology, Sichuan University",
+    "city": "Chengdu",
+    "description": "Ranked No. 1 in Stomatology specialist hospitals, known as the birthplace of modern stomatology in China.",
+    "specialties": [
+      "Stomatology"
+    ],
+    "url": "https://hellochinatrip.com/med/appointment?city=Chengdu&hospital=West%20China%20School%20of%20Stomatology%2C%20Sichuan%20University"
+  },
+  {
+    "hospital": "West China Second University Hospital, Sichuan University",
+    "city": "Chengdu",
+    "description": "National Children's Regional Medical Center, top-tier Obstetrics, Gynecology, and Pediatrics.",
+    "specialties": [
+      "Obstetrics & Gynecology",
+      "Pediatrics"
+    ],
+    "url": "https://hellochinatrip.com/med/appointment?city=Chengdu&hospital=West%20China%20Second%20University%20Hospital%2C%20Sichuan%20University"
+  },
+  {
+    "hospital": "West China Fourth Hospital, Sichuan University",
+    "city": "Chengdu",
+    "description": "Comprehensive hospital featured with Occupational Disease Prevention, Geriatrics/Palliative Care, and Tumor Rehabilitation.",
+    "specialties": [
+      "Occupational Medicine",
+      "Palliative Care"
+    ],
+    "url": "https://hellochinatrip.com/med/appointment?city=Chengdu&hospital=West%20China%20Fourth%20Hospital%2C%20Sichuan%20University"
+  },
+  {
+    "hospital": "Sichuan Integrated Chinese and Western Medicine Hospital",
+    "city": "Chengdu",
+    "description": "Key hospital for TCM inheritance and innovation, combined treatment for Oncology, Nephrology, etc.",
+    "specialties": [
+      "Integrated Medicine",
+      "Oncology"
+    ],
+    "url": "https://hellochinatrip.com/med/appointment?city=Chengdu&hospital=Sichuan%20Integrated%20Chinese%20and%20Western%20Medicine%20Hospital"
+  },
+  {
+    "hospital": "Sichuan Provincial People's Hospital",
+    "city": "Chengdu",
+    "description": "Provincial leader, featured with Geriatrics, Organ Transplantation, Clinical Lab, and Emergency Medicine.",
+    "specialties": [
+      "Geriatrics",
+      "Organ Transplantation",
+      "Emergency Medicine"
+    ],
+    "url": "https://hellochinatrip.com/med/appointment?city=Chengdu&hospital=Sichuan%20Provincial%20People's%20Hospital"
+  },
+  {
+    "hospital": "Sichuan Mental Health Center",
+    "city": "Chengdu",
+    "description": "Provincial mental health institution, Psychiatry, Mental Hygiene, and Psychosomatic Medicine.",
+    "specialties": [
+      "Psychiatry",
+      "Psychology"
+    ],
+    "url": "https://hellochinatrip.com/med/appointment?city=Chengdu&hospital=Sichuan%20Mental%20Health%20Center"
+  },
+  {
+    "hospital": "Sichuan Cancer Hospital",
+    "city": "Chengdu",
+    "description": "Largest cancer specialist hospital in Southwest China, leading in Radiotherapy, Surgery, and Medical Oncology.",
+    "specialties": [
+      "Oncology",
+      "Radiotherapy"
+    ],
+    "url": "https://hellochinatrip.com/med/appointment?city=Chengdu&hospital=Sichuan%20Cancer%20Hospital"
+  },
+  {
+    "hospital": "Sichuan Orthopaedic Hospital",
+    "city": "Chengdu",
+    "description": "First Grade 3 Class A TCM Orthopedic hospital nationwide, leading in TCM Orthopedics and Sports Injury.",
+    "specialties": [
+      "Orthopedics",
+      "Sports Medicine"
+    ],
+    "url": "https://hellochinatrip.com/med/appointment?city=Chengdu&hospital=Sichuan%20Orthopaedic%20Hospital"
+  },
+  {
+    "hospital": "Hospital of Chengdu University of Traditional Chinese Medicine",
+    "city": "Chengdu",
+    "description": "TCM leader in Southwest China, focused on TCM Ophthalmology, Gynecology, Nephrology, and Endocrinology.",
+    "specialties": [
+      "TCM",
+      "TCM Ophthalmology",
+      "TCM Gynecology"
+    ],
+    "url": "https://hellochinatrip.com/med/appointment?city=Chengdu&hospital=Hospital%20of%20Chengdu%20University%20of%20Traditional%20Chinese%20Medicine"
+  },
+  {
+    "hospital": "Affiliated Hospital of Chengdu University",
+    "city": "Chengdu",
+    "description": "Large municipal general hospital, featured with Orthopedics, Respirology, Emergency Medicine, and Gastroenterology.",
+    "specialties": [
+      "Orthopedics",
+      "Respirology",
+      "Emergency Medicine"
+    ],
+    "url": "https://hellochinatrip.com/med/appointment?city=Chengdu&hospital=Affiliated%20Hospital%20of%20Chengdu%20University"
+  },
+  {
+    "hospital": "Chengdu Women's and Children's Central Hospital",
+    "city": "Chengdu",
+    "description": "Large OB/GYN and Pediatric specialist hospital in Southwest, leading in Obstetrics, Pediatrics, and Reproductive Medicine.",
+    "specialties": [
+      "Obstetrics",
+      "Pediatrics",
+      "Reproductive Medicine"
+    ],
+    "url": "https://hellochinatrip.com/med/appointment?city=Chengdu&hospital=Chengdu%20Women's%20and%20Children's%20Central%20Hospital"
+  },
+  {
+    "hospital": "The Third People's Hospital of Chengdu",
+    "city": "Chengdu",
+    "description": "Municipal backbone hospital, strong in Cardiology, Respirology, Minimally Invasive GI Center, and Orthopedics.",
+    "specialties": [
+      "Cardiology",
+      "Respirology",
+      "Gastroenterology"
+    ],
+    "url": "https://hellochinatrip.com/med/appointment?city=Chengdu&hospital=The%20Third%20People's%20Hospital%20of%20Chengdu"
+  },
+  {
+    "hospital": "The Second People's Hospital of Chengdu",
+    "city": "Chengdu",
+    "description": "Focus on Dermatology, Burn & Plastic Surgery, and Cardiology.",
+    "specialties": [
+      "Dermatology",
+      "Burn Surgery",
+      "Cardiology"
+    ],
+    "url": "https://hellochinatrip.com/med/appointment?city=Chengdu&hospital=The%20Second%20People's%20Hospital%20of%20Chengdu"
+  },
+  {
+    "hospital": "The Fifth People's Hospital of Chengdu",
+    "city": "Chengdu",
+    "description": "Regional medical center in West Chengdu, rapid development in Geriatrics, Cardiology, and General Surgery.",
+    "specialties": [
+      "Geriatrics",
+      "Cardiology"
+    ],
+    "url": "https://hellochinatrip.com/med/appointment?city=Chengdu&hospital=The%20Fifth%20People's%20Hospital%20of%20Chengdu"
+  }
+]
